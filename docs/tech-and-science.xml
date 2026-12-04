@@ -4,8 +4,34 @@
   <id>https://sndrspk.github.io/claude-rss-wrap/tech-and-science.xml</id>
   <link rel="self" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.xml"/>
   <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html"/>
-  <updated>2026-12-02T14:04:42.064934Z</updated>
+  <updated>2026-12-04T18:16:27.230143Z</updated>
   <author><name>Feedbin Wrap</name></author>
+  <entry>
+    <title>Tech and Science, 4 December</title>
+    <id>tag:feedbin-wrap,2026-12-04:36dcbf19b1e3</id>
+    <updated>2026-12-04T18:16:27.230143Z</updated>
+    <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html#36dcbf19b1e3"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Tech and Science&lt;/strong&gt;&lt;/p&gt;
+&lt;h3&gt;Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook&lt;/h3&gt;
+&lt;p&gt;The European Commission ordered Meta to protect users from AI-generated scam ads on Instagram and Facebook. EU regulators are forcing a major platform to address deceptive AI content that risks financial harm to users.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html"&gt;NYT &amp;gt; Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;EU interior ministers agree on eight measures to tighten visa policy toward Russian nationals&lt;/h3&gt;
+&lt;p&gt;EU interior ministers agreed on eight measures to tighten visa policy for Russian nationals, including bans for combatants and stricter scrutiny for non-essential travel. The bloc is hardening its stance on Russian mobility in response to the war in Ukraine, with concrete steps affecting tourism, military personnel and data sharing.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://eualive.net/eu-interior-ministers-agree-on-eight-measures-to-tighten-visa-policy-toward-russian-nationals/"&gt;EUalive&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Dire US encryption warnings leave Europe out of the loop&lt;/h3&gt;
+&lt;p&gt;US warnings about AI threats to encryption left European officials scrambling for details, as the NSA urged an immediate shift to post-quantum cryptography. A transatlantic information gap has opened on a critical digital security issue, with Europe reacting to US alerts about AI-driven risks to foundational internet protections.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.politico.eu/article/dire-us-encryption-warnings-leave-europe-out-of-the-loop/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Cybersecurity and Data Protection – POLITICO&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Six EU countries exempted from migrant relocation quotas under new solidarity pool&lt;/h3&gt;
+&lt;p&gt;EU home affairs ministers set a 2027 solidarity target of 30,000 asylum seeker relocations or €600 million in contributions, exempting six member states from quotas. The pact’s first annual solidarity pool reveals how responsibility-sharing will work in practice, with opt-outs for Austria, Croatia, Czechia, Estonia, Poland and partial exemption for Bulgaria.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://eualive.net/six-eu-countries-exempted-from-migrant-relocation-quotas-under-new-solidarity-pool/"&gt;EUalive&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Big Tech sets new AI ‘principles’ with King Charles III&lt;/h3&gt;
+&lt;p&gt;King Charles III launched ten AI principles developed with Big Tech at Buckingham Palace, attended by Google DeepMind, Anthropic and OpenAI. A high-profile UK initiative seeks to shape global AI governance norms, with industry and monarchy aligning on voluntary guidelines.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.politico.eu/article/big-tech-ai-principles-king-charles-andy-burnham-anthropic-openai-deepmind/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Technology – POLITICO&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Tech and Science, 2 December</title>
     <id>tag:feedbin-wrap,2026-12-02:b1fed5541acf</id>
@@ -760,35 +786,5 @@
 &lt;h3&gt;&lt;a href="https://www.404media.co/arxiv-is-rate-limiting-submissions-because-it-cant-keep-up-with-ai-slop/"&gt;arXiv Is Rate Limiting Submissions Because It Can’t Keep up With AI Slop&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;404 Media&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;arXiv is now limiting researchers to two submissions per month and three active submissions at a time, after AI-generated paper volumes overwhelmed its volunteer moderators. A direct governance response to AI&amp;#x27;s effect on scholarly publishing infrastructure, with submissions nearly doubling to over 40,000 a month since 2024.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Tech and Science, 5 October</title>
-    <id>tag:feedbin-wrap,2026-10-05:ac7937b8ea27</id>
-    <updated>2026-10-05T12:29:26.051109Z</updated>
-    <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html#ac7937b8ea27"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Tech and Science&lt;/strong&gt;&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://www.wired.com/story/muse-creates-detailed-profiles-of-all-your-friends-and-family/"&gt;Muse Creates Detailed Profiles of All Your Friends and Family&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Feed: Artificial Intelligence Latest&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Meta&amp;#x27;s AI companion app Muse, downloaded by millions, builds detailed profiles of users&amp;#x27; friends and family from their conversations and data. Raises direct questions about AI governance and privacy in a mass-adopted consumer product, relevant to AI ethics and access debates.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1003794/ai-education-computational-model-thought"&gt;Our minds aren’t equipped to handle AI&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;The Verge - Science coverage for subscribers | The Verge&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;An essay argues that the AI industry&amp;#x27;s core assumption, that brains are essentially computers, misunderstands human cognition and is reshaping culture in harmful ways. A non-technical critique of AI&amp;#x27;s cognitive and cultural effects, directly matching the ethics and governance angle on AI adoption.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/network-updates/vinnova-strong-swedish-participation-new-european-effort-raw-materials"&gt;Vinnova: Strong Swedish participation in new European effort on raw materials&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Swedish research organisations are involved in 129 of 314 proposals submitted to the first call of RAMP, the EU&amp;#x27;s new Raw Materials Partnership for the Green and Digital Transition under Horizon Europe, coordinating 56 of them. Concrete data on participation in a new Horizon Europe partnership, directly relevant to EU research funding programmes.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/network-updates/university-college-dublin-launches-infection-research-ireland-help-tackle-future"&gt;University College Dublin launches Infection Research Ireland to help tackle future pandemics&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;University College Dublin has launched Infection Research Ireland, expanding its former Centre for Experimental Pathogen Host Research with a broader mandate to prepare for future pandemics. A university research centre restructuring with an expanded funding and research mission, relevant to applied research policy at European universities.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/network-updates/queens-university-belfast-benefit-ps117m-boost-pharmaceutical-innovation"&gt;Queen&amp;#x27;s University Belfast to benefit from £11.7M boost for pharmaceutical innovation&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Queen&amp;#x27;s University Belfast will receive £11.7 million from UK Research and Innovation&amp;#x27;s Local Innovation Partnerships Fund to accelerate pharmaceutical innovation and help businesses bring products to market. A specific, named research funding decision affecting a university, with amount and funder identified.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/network-updates/inesc-tec-and-efacec-signed-programme-agreement-introducing-new-model-collaboration"&gt;INESC TEC and Efacec signed programme agreement, introducing new model for collaboration with industry&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;INESC TEC and Portuguese energy company Efacec have renewed their three-decade partnership and launched a new collaboration model for industry engagement that INESC TEC plans to extend to other partners. Shows a European research centre restructuring how it works with industry, relevant to applied research funding and institutional policy.&lt;/p&gt;</content>
   </entry>
 </feed>
