@@ -4,8 +4,38 @@
   <id>https://sndrspk.github.io/claude-rss-wrap/tech-and-science.xml</id>
   <link rel="self" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.xml"/>
   <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html"/>
-  <updated>2026-12-07T21:27:52.127467Z</updated>
+  <updated>2026-12-09T18:42:47.128845Z</updated>
   <author><name>Feedbin Wrap</name></author>
+  <entry>
+    <title>Tech and Science, 9 December</title>
+    <id>tag:feedbin-wrap,2026-12-09:752e9cd1441a</id>
+    <updated>2026-12-09T18:42:47.128845Z</updated>
+    <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html#752e9cd1441a"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Tech and Science&lt;/strong&gt;&lt;/p&gt;
+&lt;h3&gt;EU plans carve-outs on AI monitoring of workers’ ‘brain data’&lt;/h3&gt;
+&lt;p&gt;The European Commission’s upcoming Quality Jobs Act would ban AI-based monitoring of workers’ brain data to assess cognitive abilities, with limited exemptions for safety-critical roles such as fatigue detection for drivers. The proposal marks the EU’s first major move to regulate neurotechnology in workplaces, setting a precedent for how AI may be governed in employment contexts.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.politico.eu/article/eu-plans-carve-outs-on-ai-monitoring-of-workers-brain-data/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Artificial Intelligence – POLITICO&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Encryption crisis sparks warning over Europe’s digital ID&lt;/h3&gt;
+&lt;p&gt;Estonia has warned the European Commission that the EU’s planned digital identity wallet relies on P-256 encryption, which new AI advances may soon break, urging a shift to post-quantum cryptography. The alert highlights a critical vulnerability in a flagship EU digital infrastructure project, with implications for the security of cross-border authentication systems.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.politico.eu/article/encryption-crisis-blows-hole-in-europes-digital-id-plans/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Cybersecurity and Data Protection – POLITICO&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;EU moves to loosen China’s grip on its supply chains&lt;/h3&gt;
+&lt;p&gt;The European Commission proposed DiversifyEU and ReadyEU to reduce reliance on critical foreign suppliers and counter economic coercion, as China’s trade surplus with the EU hit a record $34.8 billion in November. The measures signal a strategic shift in EU trade policy to mitigate supply chain risks and assert economic sovereignty.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.politico.eu/article/eu-trade-diversify-supply-chains-loosen-china-grip/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Technology – POLITICO&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Council sets out vision for the next generation of European Capitals of Culture&lt;/h3&gt;
+&lt;p&gt;The Council of the EU agreed its negotiating position on renewing the European Capitals of Culture programme for 2034–2047, simplifying selection criteria and placing greater emphasis on long-term legacy. The update modernises one of the EU’s most visible cultural initiatives, with implications for how cities use culture to drive urban development.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://eualive.net/council-sets-out-vision-for-the-next-generation-of-european-capitals-of-culture/"&gt;EUalive&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Bulgaria pushes for EU action against online gambling ads&lt;/h3&gt;
+&lt;p&gt;Bulgaria is pushing the European Commission to amend the Digital Services Act to require very large online platforms to respect national bans on gambling advertising. The proposal could strengthen cross-border enforcement of national restrictions, affecting how digital ads are policed across the EU.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://eualive.net/bulgaria-pushes-for-eu-action-against-online-gambling-ads/"&gt;EUalive&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Metsola secures path to historic third term as centrist groups seal midterm pact&lt;/h3&gt;
+&lt;p&gt;Roberta Metsola secured backing from the EPP, S&amp;amp;D and Renew Europe for a third term as European Parliament president, with a vote scheduled for 19 January 2027. The deal cements centrist control of the Parliament’s leadership and sets the political tone for the remainder of the 2024–2029 legislature.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://eualive.net/metsola-secures-path-to-historic-third-term-as-centrist-groups-seal-midterm-pact/"&gt;EUalive&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Tech and Science, 7 December</title>
     <id>tag:feedbin-wrap,2026-12-07:a380cc1fd9ac</id>
@@ -756,35 +786,5 @@
 &lt;h3&gt;&lt;a href="https://www.wired.com/story/book-publishers-are-quietly-using-more-ai-staff-are-revolting/"&gt;Book Publishers Are Quietly Using More AI. Staff Are Revolting&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;Feed: Artificial Intelligence Latest&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;Staff at three major publishing houses told WIRED that executives are pushing increased use of large language models for publicity copy, cover art, back-cover blurbs and emails, with junior employees pressured to champion the tools. Direct evidence of AI adoption inside a media sector, including labour pushback from staff, matching the profile&amp;#x27;s focus on AI adoption in media and its effects on workers.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Tech and Science, 9 October</title>
-    <id>tag:feedbin-wrap,2026-10-09:152f88da6b5b</id>
-    <updated>2026-10-09T12:01:21.303180Z</updated>
-    <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html#152f88da6b5b"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Tech and Science&lt;/strong&gt;&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/news/open-science/european-open-science-cloud-federation-opens-business"&gt;European Open Science Cloud Federation opens for business&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;The European Open Science Cloud (EOSC) Federation has opened to the public, giving researchers easier access to data repositories from more than 200 research organisations across Europe. A decade-long EU research infrastructure project now live, directly affecting how European researchers share and access data.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/news/international-news/concern-after-europeans-endorse-us-science-agenda"&gt;Concern after Europeans endorse US science agenda&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Germany&amp;#x27;s largest research funder has voiced concern after Berlin and 15 other countries, including several in Europe, endorsed a US-led science policy statement called the Kyoto Vision. Signals a shift in European research policy alignment with Washington, raising questions about research autonomy.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/news/partnerships/eu-governments-debate-19-partnership-horizon-europe-portfolio"&gt;EU governments to debate a 19-partnership Horizon Europe portfolio&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;EU research ministers will meet on 12-13 October in Dublin to discuss a proposed portfolio of 19 partnerships for the next phase of Horizon Europe. A concrete decision point shaping which research areas get funded under Horizon Europe&amp;#x27;s successor programme.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/news/eu-budget/parliament-stands-firm-budget-council-readies-negotiating-box"&gt;Parliament stands firm on budget as Council readies negotiating box&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;The European Parliament is holding firm on its budget demands as the Council prepares a revised negotiating position on the 2028-34 Multiannual Financial Framework, amending the €1.73 trillion June proposal with likely cuts. The MFF outcome will determine the funding envelope available for Horizon Europe and other EU research programmes.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.wired.com/story/tristan-harris-tech-nonprofit-is-laying-off-most-staff-and-going-founder-led/"&gt;Tristan Harris’ Tech Nonprofit Is Laying Off Most Staff and Going ‘Founder-Led’&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Feed: Artificial Intelligence Latest&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;The Center for Humane Technology, the nonprofit co-founded by Tristan Harris that helped spark concern over excessive screen time, is laying off most of its staff and shifting to a &amp;#x27;founder-led&amp;#x27; model after internal disputes over strategy. A prominent digital-ethics watchdog is scaling back just as AI governance debates intensify.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.nytimes.com/2026/10/09/podcasts/hardfork-anthropic-ai-morals.html"&gt;Anthropic’s Quest to Give A.I. Morals&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;NYT &amp;gt; Technology&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;A new account details Anthropic&amp;#x27;s internal effort to build moral reasoning and values into its AI models, describing the work as part research, part evangelism. Offers a rare look inside how a major AI lab approaches ethics and governance rather than pure capability building.&lt;/p&gt;</content>
   </entry>
 </feed>
