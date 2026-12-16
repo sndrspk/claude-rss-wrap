@@ -4,8 +4,38 @@
   <id>https://sndrspk.github.io/claude-rss-wrap/tech-and-science.xml</id>
   <link rel="self" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.xml"/>
   <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html"/>
-  <updated>2026-12-14T23:13:23.710678Z</updated>
+  <updated>2026-12-16T18:41:59.969506Z</updated>
   <author><name>Feedbin Wrap</name></author>
+  <entry>
+    <title>Tech and Science, 16 December</title>
+    <id>tag:feedbin-wrap,2026-12-16:1e858b06f899</id>
+    <updated>2026-12-16T18:41:59.969506Z</updated>
+    <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html#1e858b06f899"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Tech and Science&lt;/strong&gt;&lt;/p&gt;
+&lt;h3&gt;Bank of England has no specific plans for an AI bubble pop&lt;/h3&gt;
+&lt;p&gt;The Bank of England has confirmed it has no dedicated team or specific plans to handle a potential crash in AI-related stocks, despite earlier warnings from Governor Andrew Bailey about economic risks from a price correction in tech companies. The admission highlights a gap between risk warnings and preparedness at the central bank, raising questions about systemic safeguards as AI-driven market volatility grows.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.politico.eu/article/uk-bank-of-england-no-specific-plans-ai-bubble-pop/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Artificial Intelligence – POLITICO&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;AI agents can now do our Christmas shopping. But can we trust them?&lt;/h3&gt;
+&lt;p&gt;Shopify and other platforms are pushing AI agents that can autonomously complete transactions, with a quarter of US online shoppers planning to start holiday shopping via AI this year. The rapid shift from AI recommendations to AI-driven purchases marks a turning point in e-commerce, with implications for consumer trust, data privacy and the future of retail.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176"&gt;English – The Conversation&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Big tech is spending billions on AI but still failing to tackle online child abuse – new report&lt;/h3&gt;
+&lt;p&gt;A report by Australia’s eSafety Commissioner finds major tech platforms are failing to deploy safeguards against child sexual abuse material, even as they roll out new AI features and products. The findings expose a critical gap between AI innovation and safety obligations, with platforms prioritising new capabilities over protecting vulnerable users.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://theconversation.com/big-tech-is-spending-billions-on-ai-but-still-failing-to-tackle-online-child-abuse-new-report-299188"&gt;English – The Conversation&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Where’s AI heading in 2027? The trends that may shape the year ahead&lt;/h3&gt;
+&lt;p&gt;AI agents capable of performing multi-step tasks autonomously are entering workplaces, with 80% of UK financial services firms already deploying them, though only 2% use fully autonomous systems. The trend signals a shift from AI as a tool to AI as an active participant in workflows, raising questions about oversight, accountability and labour displacement.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616"&gt;English – The Conversation&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;EU institutions may get slammed by AI cyberattacks over holidays, cyber unit warns&lt;/h3&gt;
+&lt;p&gt;The EU’s cyber defence unit CERT-EU has warned that EU institutions face a heightened risk of AI-driven cyberattacks during the Christmas holidays, citing a surge in automated attacks using tools like ARTEX. The alert underscores the growing sophistication of cyber threats and the vulnerability of public institutions during low-staffing periods.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.politico.eu/article/eu-institutions-may-get-slammed-by-ai-cyberattacks-over-holidays-cyber-unit-warns/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Cybersecurity and Data Protection – POLITICO&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Von der Leyen and Modi sign landmark EU-India trade deal&lt;/h3&gt;
+&lt;p&gt;The EU and India have signed a landmark trade deal after nearly two decades of negotiations, lowering tariffs on European cars, machinery and food in exchange for reduced duties on Indian textiles and leather. The agreement deepens economic ties between the bloc and a key global partner, offering an alternative to reliance on China amid shifting geopolitical dynamics.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Technology – POLITICO&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Tech and Science, 14 December</title>
     <id>tag:feedbin-wrap,2026-12-14:e4fce6c39cbe</id>
@@ -780,35 +810,5 @@
 &lt;h3&gt;&lt;a href="https://www.404media.co/accenture-tells-employees-they-can-now-spend-only-29-on-claude-per-month/"&gt;Accenture Tells Employees They Can Now Spend Only $29 on Claude Per Month&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;404 Media&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;Accenture has told employees it will now cap spending on Anthropic&amp;#x27;s Claude at $29 per person per month, down from some cases of $1,000, as token costs spiral. A concrete case of a major employer curbing AI adoption after initial unlimited rollout, showing the real cost pressures behind corporate AI use.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Tech and Science, 14 October</title>
-    <id>tag:feedbin-wrap,2026-10-14:f37b43f76130</id>
-    <updated>2026-10-14T10:26:50.659473Z</updated>
-    <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html#f37b43f76130"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Tech and Science&lt;/strong&gt;&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/news/r-d-funding/horizon-europe/research-community-appeal-national-governments-over-planned-eu-budget-cut"&gt;Research community to appeal to national governments over planned EU budget cut&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Brussels research lobby groups are rethinking their campaign strategy after the Council of the EU proposed a 9.6% cut to the research budget. Direct threat to the scale of Horizon Europe funding, with lobbies now shifting tactics to appeal to national governments.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/news/r-d-funding/horizon-europe/funding-radar-horizon-europe-opens-eu225m-call-advanced-materials-and"&gt;Funding Radar: Horizon Europe opens €225M call for advanced materials and manufacturing&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Horizon Europe has opened a €224.7 million call for collaborative projects on chemicals, advanced materials and critical raw materials. A concrete, large funding call under Horizon Europe with a clear policy aim of strengthening European raw-materials capacity.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/news/research-and-innovation-gap/lithuanian-model-could-help-horizon-europe-funds-go-further-says"&gt;Lithuanian model could help Horizon Europe funds go further, says vice-minister&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Lithuania&amp;#x27;s vice-minister for education, science and sport is urging other EU countries to copy a national scheme that funds researchers who narrowly missed out on Horizon Europe grants. A concrete national fix for stretching scarce EU research money further, proposed as a model for wider adoption.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/news/r-d-funding/partnerships/data-corner-public-and-private-sectors-take-equal-shares-joint-undertaking"&gt;Data Corner: Public and private sectors take equal shares of Joint Undertaking funding&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;A new data analysis finds that public and private sectors receive roughly equal shares of funding from the EU&amp;#x27;s Joint Undertakings, as negotiations to reshape these research partnerships intensify. Hard data feeding directly into the live debate over how Horizon Europe&amp;#x27;s partnership structures should be redesigned.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://sciencebusiness.net/viewpoint/start-ups/viewpoint-grant-system-funds-ability-apply-grants"&gt;Viewpoint: The grant system funds the ability to apply for grants&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Science Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;A London spatial-computing founder describes how his company&amp;#x27;s application to a major European innovation fund was rated highly on technical merit by evaluators but rejected for reasons unrelated to the technology. A first-hand account exposing how procedural and bureaucratic factors, not innovation quality, can decide EU grant outcomes.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.wired.com/story/openai-and-anthropic-tell-british-lawmakers-regulate-us/"&gt;OpenAI and Anthropic Tell British Lawmakers: Regulate Us&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Feed: Artificial Intelligence Latest&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI and Anthropic executives told a UK parliamentary committee they want government regulation of AI, on the same day Britain&amp;#x27;s spy chief warned AI could be used to create bioweapons. Major AI developers publicly calling for binding rules, set against an official warning about catastrophic misuse risks.&lt;/p&gt;</content>
   </entry>
 </feed>
