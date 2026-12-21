@@ -4,8 +4,38 @@
   <id>https://sndrspk.github.io/claude-rss-wrap/tech-and-science.xml</id>
   <link rel="self" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.xml"/>
   <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html"/>
-  <updated>2026-12-18T14:47:31.692227Z</updated>
+  <updated>2026-12-21T12:11:36.285173Z</updated>
   <author><name>Feedbin Wrap</name></author>
+  <entry>
+    <title>Tech and Science, 21 December</title>
+    <id>tag:feedbin-wrap,2026-12-21:5694d244aaf1</id>
+    <updated>2026-12-21T12:11:36.285173Z</updated>
+    <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html#5694d244aaf1"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Tech and Science&lt;/strong&gt;&lt;/p&gt;
+&lt;h3&gt;Poroshenko marks Ukraine’s EU cluster milestone with a call for faster domestic reforms&lt;/h3&gt;
+&lt;p&gt;The European Union opened the final two negotiating clusters in Ukraine’s accession talks, covering Green Agenda and Sustainable Connectivity, and Resources, Agriculture and Cohesion. All 27 member states agreed, clearing the way for full negotiations after earlier objections from Hungary and Slovakia, shifting the burden to Kyiv to demonstrate compliance with EU standards.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://eualive.net/poroshenko-marks-ukraines-eu-cluster-milestone-with-a-call-for-faster-domestic-reforms/"&gt;EUalive&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists&lt;/h3&gt;
+&lt;p&gt;EU lawmakers called on the European Commission to act after spyware targeted two POLITICO journalists in Brussels. Belgian intelligence services found highly sophisticated malicious software used against the journalists, with officials suggesting it was likely carried out by a nondemocratic state or a wealthy individual.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Cybersecurity and Data Protection – POLITICO&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns&lt;/h3&gt;
+&lt;p&gt;The new head of the EU’s financial markets watchdog warned that Europe cannot be kept in the dark about AI risks and needs better access to advanced AI models. Carlo Comporti, chair of the European Securities and Markets Authority, stated that the EU must have the latest information on cyber risks and AI developments to protect its citizens, even if these models are developed outside the bloc.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Artificial Intelligence – POLITICO&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Europe’s US charm offensive faces reality check&lt;/h3&gt;
+&lt;p&gt;Senior EU lawmakers plan a US charm offensive in 2027 to deepen cooperation on Ukraine, AI and trade after the Democrats’ midterm victories. The European Parliament’s US delegation, led by Brando Benifei, will visit Washington in March to push for common solutions on AI regulation, Ukraine support and trade amid shifting US political dynamics.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Technology – POLITICO&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;“They wanted to paralyse the country” – behind the scenes of the cyberattack on Orlen&lt;/h3&gt;
+&lt;p&gt;Poland’s largest energy company, Orlen, was hit by a major cyberattack that disrupted fuel distribution and card payments across several countries. The attack, likely originating from the East, forced Orlen to isolate parts of its IT systems, raising concerns about the intent and possible links to Russian cybercriminal groups.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://eualive.net/they-wanted-to-paralyse-the-country-behind-the-scenes-of-the-cyberattack-on-orlen/"&gt;EUalive&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Research: Europe’s AI reality depends on how you count it&lt;/h3&gt;
+&lt;p&gt;A new report highlights that Europe’s AI progress depends heavily on how metrics like language costs, model origins and data centre capacity are measured. The State of AI Europe 2026 report argues that unit choices—such as token pricing per language or data centre megawatts—can obscure true costs, origins and impacts of AI deployment in Europe.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://eualive.net/research-europes-ai-reality-depends-on-how-you-count-it/"&gt;EUalive&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Tech and Science, 18 December</title>
     <id>tag:feedbin-wrap,2026-12-18:4a18f1c4d6aa</id>
@@ -788,27 +818,5 @@
 &lt;h3&gt;&lt;a href="https://www.politico.eu/article/europe-ai-strategy-frontier-models-us-china/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Europe’s leaders abandon the race for frontier AI&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;Artificial Intelligence – POLITICO&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;European officials and executives are openly abandoning efforts to build competitive frontier AI models, arguing instead that Europe should focus on applying existing US and Chinese technology. Marks a quiet but significant shift in EU AI strategy away from building sovereign models and toward adoption, with direct consequences for funding priorities and industrial policy.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Tech and Science, 17 October (anthropic)</title>
-    <id>tag:feedbin-wrap,2026-10-17:12e94ec69d21</id>
-    <updated>2026-10-17T09:35:34.416643Z</updated>
-    <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html#12e94ec69d21"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Tech and Science&lt;/strong&gt;&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://www.wired.com/story/ai-generated-hot-girls-are-ripping-off-comedians-to-boost-their-horny-content/"&gt;AI-Generated Hot Girls Are Ripping Off Comedians to Boost Their Horny Content&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Feed: Artificial Intelligence Latest&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;A network of AI-generated &amp;#x27;model&amp;#x27; accounts is lifting material from stand-up comedians to drive traffic to paid OnlyFans and Fanvue profiles, with no real recourse for the comedians involved. Shows AI being used to exploit creative labour and divert audience attention and income from media-sector workers, a core concern for AI adoption in media.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.wired.com/story/maybe-chatbots-shouldnt-get-to-say-i-or-me/"&gt;Maybe Chatbots Shouldn’t Get to Say ‘I’ or ‘Me’&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Feed: Artificial Intelligence Latest&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;MIT professor Sherry Turkle argues that chatbots using first-person pronouns like &amp;#x27;I&amp;#x27; and &amp;#x27;me&amp;#x27; are fostering unhealthy emotional dependence in users. Raises a governance and design question about anthropomorphic AI interfaces and their psychological effects, relevant to AI ethics debates.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.404media.co/podcast-cops-can-use-ai-to-pinpoint-your-home-with-just-one-photo/"&gt;Podcast: Cops Can Use AI to Pinpoint Your Home with Just One Photo&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;404 Media&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;A 404 Media podcast examines Raven, an AI tool (formerly Geospy) that police can now use to pinpoint a specific house from a single interior photo, alongside a judge&amp;#x27;s ruling that a related Flock surveillance search was unconstitutional. Concerns AI surveillance capability and its legal limits, a governance issue with implications beyond the US context.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.404media.co/heres-what-telegram-giving-data-to-the-u-s-government-looks-like/"&gt;Here’s What Telegram Giving Data to the U.S. Government Looks Like&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;404 Media&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Newly filed court records show the exact data, phone number, user ID and IP address, that Telegram handed over to US authorities for a specific user. Illustrates how a major messaging platform cooperates with government data requests, a digital ethics and privacy question with cross-border relevance.&lt;/p&gt;</content>
   </entry>
 </feed>
