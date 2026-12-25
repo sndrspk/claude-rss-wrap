@@ -4,8 +4,22 @@
   <id>https://sndrspk.github.io/claude-rss-wrap/tech-and-science.xml</id>
   <link rel="self" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.xml"/>
   <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html"/>
-  <updated>2026-12-23T17:03:17.417413Z</updated>
+  <updated>2026-12-25T17:07:25.721058Z</updated>
   <author><name>Feedbin Wrap</name></author>
+  <entry>
+    <title>Tech and Science, 25 December</title>
+    <id>tag:feedbin-wrap,2026-12-25:2b91c2e45299</id>
+    <updated>2026-12-25T17:07:25.721058Z</updated>
+    <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html#2b91c2e45299"/>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Tech and Science&lt;/strong&gt;&lt;/p&gt;
+&lt;h3&gt;Dutch court orders Meta to halt smart glasses sales in the Netherlands over privacy risks&lt;/h3&gt;
+&lt;p&gt;A Dutch court ordered Meta to immediately halt sales of its camera-equipped smart glasses in the Netherlands and stop processing recordings of Dutch residents without a valid GDPR legal basis. The ruling imposes daily fines of up to €100,000 from 18 January 2027, capped at €10 million, and targets privacy risks from AI-enabled recording devices.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://eualive.net/dutch-court-orders-meta-to-halt-smart-glasses-sales-in-the-netherlands-over-privacy-risks/"&gt;EUalive&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3&gt;Feeling sick at 3am? What AI can and can’t tell you&lt;/h3&gt;
+&lt;p&gt;A growing share of Australians now use AI for health advice, with 29% doing so at least monthly in 2026, up from 17% in 2024. The trend raises stakes for patient safety as AI answers can be wrong, with potentially fatal consequences for conditions like heart attacks.&lt;/p&gt;
+&lt;p&gt;&lt;small style="font-variant: small-caps"&gt;&lt;a href="https://theconversation.com/feeling-sick-at-3am-what-ai-can-and-cant-tell-you-292783"&gt;English – The Conversation&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Tech and Science, 23 December</title>
     <id>tag:feedbin-wrap,2026-12-23:67908ee71624</id>
@@ -788,35 +802,5 @@
 &lt;h3&gt;&lt;a href="https://theconversation.com/ukraines-drone-strikes-on-russian-data-centres-may-change-how-we-see-disinformation-294344"&gt;Ukraine’s drone strikes on Russian data centres may change how we see disinformation&lt;/a&gt;&lt;/h3&gt;
 &lt;p&gt;&lt;small&gt;English – The Conversation&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;Ukrainian drone strikes destroyed Russian data centres belonging to Yandex and Sberbank, cutting Yandex traffic by 94% and disrupting search, email and financial services across Russia. The strikes turn physical data infrastructure into a military target and raise unresolved questions about what counts as &amp;#x27;digital sovereignty&amp;#x27; and whether destroying servers can curb disinformation.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Tech and Science, 17 October (mistral)</title>
-    <id>tag:feedbin-wrap,2026-10-17:2aa52086f546</id>
-    <updated>2026-10-17T16:45:45.885847Z</updated>
-    <link rel="alternate" href="https://sndrspk.github.io/claude-rss-wrap/tech-and-science.html#2aa52086f546"/>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Tech and Science&lt;/strong&gt;&lt;/p&gt;
-&lt;h3&gt;&lt;a href="https://www.politico.eu/article/ursula-von-der-leyen-pitches-ai-solution-reduce-reporting-european-businesses/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Von der Leyen pitches AI as solution to reduce reporting for European businesses&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Artificial Intelligence – POLITICO&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;European Commission President Ursula von der Leyen proposed using AI to implement an ‘only once’ business reporting rule, letting companies submit data once for reuse by public administrations. The plan ties AI adoption to a concrete EU policy change that reduces administrative burdens on businesses across the bloc.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.politico.eu/article/eu-ai-liability-law-openai-sam-altman/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;The EU shelved AI liability rules. Sam Altman has revived the debate.&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Artificial Intelligence – POLITICO&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;EU parliamentarians are reviving calls for an AI liability law after OpenAI’s Sam Altman said companies should be responsible for harms caused by their models. The debate directly affects governance and accountability for AI in Europe, with potential legislative consequences.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.politico.eu/article/europol-ai-new-weapons-new-privacy-risks-reboots-for-the-era/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;Europe’s AI policing plan stokes privacy concerns&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Artificial Intelligence – POLITICO&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Senior EU officials warn that plans to expand Europol’s AI powers and double its budget to €3 billion raise significant privacy concerns. The proposal intersects AI adoption, law enforcement, and digital rights, with high stakes for oversight and civil liberties.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.politico.eu/article/female-european-parliament-lawmakers-targeted-deepfake-porn/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;50 members of European Parliament targeted by deepfake porn, report says&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Artificial Intelligence – POLITICO&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;A report finds that 50 MEPs, including 46 women, have been targeted by deepfake pornography, with one in six female MEPs affected. The scale of the issue highlights the urgent need for enforcement of AI-related protections and digital ethics in European institutions.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.politico.eu/article/ursula-von-der-leyen-eu-offer-single-market-access-to-candidate-countries/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;EU to offer single-market access to candidate countries&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Artificial Intelligence – POLITICO&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;The EU will offer candidate countries gradual integration into the single market, including access to research programmes like Horizon Europe, while their accession is processed. This policy shift affects funding, research collaboration, and the strategic alignment of non-EU countries with EU programmes.&lt;/p&gt;
-&lt;hr&gt;
-&lt;h3&gt;&lt;a href="https://www.politico.eu/article/ursula-von-der-leyen-eu-budget-independence-germany-cuts/?utm_source=RSS_Feed&amp;amp;utm_medium=RSS&amp;amp;utm_campaign=RSS_Syndication"&gt;EU budget must bankroll Europe’s independence, von der Leyen says&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;small&gt;Horizon Europe – POLITICO&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Ursula von der Leyen argued the EU’s next seven-year budget must fund Europe’s independence from foreign powers, including investments in AI and strategic industries. The statement ties budget decisions to long-term research funding and technological sovereignty, a core EU priority.&lt;/p&gt;</content>
   </entry>
 </feed>
