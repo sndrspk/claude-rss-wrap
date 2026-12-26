@@ -511,9 +511,14 @@ def call_provider(provider: str, model: str, system: str, user: str,
 
 # --------------------------------------------------------------------- atom
 
-def source_link(url: str | None, name: str | None) -> str:
+def source_link(url: str | None, name: str | None,
+                title: str | None = "") -> str:
     url = (url or "").strip()
-    text = html.escape(name or url or "")
+    if name and title:
+        label = f"{name}: {title}"
+    else:
+        label = name or title or url or ""
+    text = html.escape(label)
     if not url:
         return text
     return f'<a href="{html.escape(url)}">{text}</a>'
@@ -521,8 +526,8 @@ def source_link(url: str | None, name: str | None) -> str:
 
 def render_entry_html(label: str, picks: list[dict]) -> str:
     """One pick as HTML: plain (unlinked) title, the blurb paragraph, then the
-    source name(s) at the bottom as the link, small caps where supported.
-    Merged picks list every outlet's link on that bottom line."""
+    source link(s) at the bottom ("Source: Title"), small caps where
+    supported. Merged picks list every outlet's link on that bottom line."""
     parts = []
     for pick in picks:
         entry = pick["entry"]
@@ -530,9 +535,9 @@ def render_entry_html(label: str, picks: list[dict]) -> str:
         summary = html.escape(pick.get("summary", ""))
         why = html.escape(pick.get("why", ""))
         blurb = " ".join(part for part in (summary, why) if part)
-        links = [source_link(entry.get("url"), pick.get("source"))]
+        links = [source_link(entry.get("url"), pick.get("source"), entry.get("title"))]
         for a in pick.get("also") or []:
-            links.append(source_link(a.get("url"), a.get("source")))
+            links.append(source_link(a.get("url"), a.get("source"), a.get("title")))
         sources = " ".join(links)
         parts.append(
             f"<h3>{title}</h3>\n"
@@ -727,6 +732,7 @@ def build_picks(selected: list[dict], entries: list[dict], tag_cfg: dict,
             also.append({
                 "url": other.get("url") or "",
                 "source": titles.get(other.get("feed_id"), ""),
+                "title": other.get("title") or "",
             })
         picks.append({
             "entry": entry,
